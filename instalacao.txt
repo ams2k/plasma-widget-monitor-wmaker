@@ -1,0 +1,29 @@
+
+Se fizer alterações, compactar pastas, estando dentro da pasta monitor-wmaker,
+para recriar o arquivo monitor-wmaker.plasmoid
+
+zip -r ../monitor-wmaker.plasmoid metadata.json contents
+
+
+1) Instalar
+
+kpackagetool6 -t Plasma/Applet -i monitor-wmaker.plasmoid
+
+2) Remover. Depende de qual versão você quer remover.
+
+2.1) Antes de remover, tire o widget da área de trabalho
+
+- Entre no Modo de edição e clique no ícone de remover (lixeira ou X) dele. 
+- Depois rode o comando e, se ele ainda aparecer na lista de widgets
+
+2.2) Monitor Compacto
+
+kpackagetool6 -t Plasma/Applet -r org.biglinux.monitorcompacto
+
+2.3) Monitor Window Maker
+
+kpackagetool6 -t Plasma/Applet -r org.biglinux.monitorwmaker
+
+2.4) Recarregue o Plasma
+
+systemctl --user restart plasma-plasmashell
