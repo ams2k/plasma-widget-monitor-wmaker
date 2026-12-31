@@ -3,6 +3,17 @@
 Widget de monitoramento do Clima, CPU (uso e temperatura, Memória, Diso, Rede,
 ao estilo do Window Maker
 
+### Crie uma conta no fornecedor do clima para obter uma KEY agratuíta.
+
+ Permite 500 consultas diárias gratuítas.
+
+ https://www.worldweatheronline.com/weather-api/signup/
+
+ Se fizer alterações, compactar pastas, estando dentro da pasta monitor-wmaker,
+ para recriar o arquivo monitor-wmaker.plasmoid
+
+ zip -r ../monitor-wmaker.plasmoid metadata.json contents
+
 
 Escrito em QML: **não precisa compilar**. Basta empacotar ou instalar a pasta.
 
